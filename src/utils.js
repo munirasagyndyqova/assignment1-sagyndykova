@@ -5,7 +5,13 @@ function sendJson(res, status, body, extraHeaders = {}) {
   });
   res.end(JSON.stringify(body));
 }
-
+function sendError(res, status, message, details, extraHeaders = {}) {
+  const error = { status, message };
+  if (details) {
+    error.details = details;
+  }
+  sendJson(res, status, { error }, extraHeaders);
+}
 function parseBody(req) {
   return new Promise((resolve, reject) => {
     let raw = '';
@@ -33,4 +39,4 @@ function parseBody(req) {
   });
 }
 
-module.exports = { sendJson, parseBody };
+module.exports = { sendJson, sendError, parseBody };
