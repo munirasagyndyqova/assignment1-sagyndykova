@@ -5,7 +5,7 @@ const BASE_PATH = '/api/songs';
 
 const INFO = {
   fullName: 'Munira Sagyndykova',
-  group: 'SE:2536',
+  group: 'SE-2536',
   variant: 7,
   resource: 'songs',
   endpoints: [
