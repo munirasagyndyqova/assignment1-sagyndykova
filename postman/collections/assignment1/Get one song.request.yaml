@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:3000/api/songs/1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0001
+method: GET
+order: 3000

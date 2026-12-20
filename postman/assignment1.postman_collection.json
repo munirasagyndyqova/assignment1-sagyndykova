@@ -1,0 +1,19 @@
+{
+  "info": {
+    "name": "assignment1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Info", "request": { "method": "GET", "header": [], "url": { "raw": "http://localhost:3000/" } } },
+    { "name": "List songs", "request": { "method": "GET", "header": [], "url": { "raw": "http://localhost:3000/api/songs" } } },
+    { "name": "Get one song", "request": { "method": "GET", "header": [], "url": { "raw": "http://localhost:3000/api/songs/1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0001" } } },
+    { "name": "Create song (POST)", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"title\": \"Starboy\", \"artist\": \"The Weeknd\", \"genre\": \"R&B\", \"durationSec\": 230 }", "options": { "raw": { "language": "json" } } }, "url": { "raw": "http://localhost:3000/api/songs" } } },
+    { "name": "Replace song (PUT)", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"title\": \"Sweater Weather\", \"artist\": \"The Neighbourhood\", \"genre\": \"Indie\", \"durationSec\": 241 }", "options": { "raw": { "language": "json" } } }, "url": { "raw": "http://localhost:3000/api/songs/1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0001" } } },
+    { "name": "Update song (PATCH)", "request": { "method": "PATCH", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"genre\": \"Pop Rock\" }", "options": { "raw": { "language": "json" } } }, "url": { "raw": "http://localhost:3000/api/songs/1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0001" } } },
+    { "name": "Delete song (DELETE)", "request": { "method": "DELETE", "header": [], "url": { "raw": "http://localhost:3000/api/songs/1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0005" } } },
+    { "name": "Error - Invalid JSON", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"title\": ", "options": { "raw": { "language": "json" } } }, "url": { "raw": "http://localhost:3000/api/songs" } } },
+    { "name": "Error - Validation", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"artist\": \"Queen\", \"durationSec\": -5 }", "options": { "raw": { "language": "json" } } }, "url": { "raw": "http://localhost:3000/api/songs" } } },
+    { "name": "Error - Not found", "request": { "method": "GET", "header": [], "url": { "raw": "http://localhost:3000/api/songs/nonexistent-id" } } },
+    { "name": "Error - Method not allowed", "request": { "method": "DELETE", "header": [], "url": { "raw": "http://localhost:3000/api/songs" } } }
+  ]
+}

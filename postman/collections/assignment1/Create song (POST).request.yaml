@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:3000/api/songs
+method: POST
+body:
+  type: json
+  content: '{ "title": "Starboy", "artist": "The Weeknd", "genre": "R&B", "durationSec": 230 }'
+order: 4000

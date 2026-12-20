@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:3000/api/songs
+method: POST
+body:
+  type: json
+  content: '{ "artist": "Queen", "durationSec": -5 }'
+order: 9000
