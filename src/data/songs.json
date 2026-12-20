@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0001",
+    "title": "Sweater Weather",
+    "artist": "The Neighbourhood",
+    "genre": "Alternative",
+    "durationSec": 240,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0002",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "genre": "Pop",
+    "durationSec": 294,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0003",
+    "title": "Love Me Harder",
+    "artist": "The Weeknd",
+    "genre": "R&B",
+    "durationSec": 236,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0004",
+    "title": "Swim",
+    "artist": "Chase Atlantic",
+    "genre": "Alternative R&B",
+    "durationSec": 232,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "1b0c7d52-8c1a-4f0e-9a51-3f2a6b1c0005",
+    "title": "Why'd You Only Call Me When You're High?",
+    "artist": "Arctic Monkeys",
+    "genre": "Indie Rock",
+    "durationSec": 161,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  }
+]
